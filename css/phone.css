@@ -25,6 +25,10 @@
     padding: 5px 25px;
 }
 
+#home::before{
+    height: 585px;
+}
+
 #home p{
     font-size: 1rem;
 }
@@ -36,15 +40,6 @@
 
 #services .box img{
     height: 140px;
-}
-
-/* About Section */
-#clients{
-    flex-wrap: wrap;
-}
-
-#clients img{
-    height: 125px;
 }
 
 /* Contact Section */
